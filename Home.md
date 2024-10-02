@@ -11,8 +11,3 @@ This documentation is intended for developers interested in contributing to the 
 
 ## How can I contribute?
 To contribute to this project, please first check out our contribution guide. You can find it in the menu of this documentation.
-
-***
-Nimbus Experience 1.0.0b1
-
-Nimbus Ambient Screen™ 2024 
